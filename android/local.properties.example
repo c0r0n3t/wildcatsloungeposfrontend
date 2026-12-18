@@ -1,0 +1,13 @@
+sdk.dir=C\:\\Users\\<you>\\AppData\\Local\\Android\\Sdk
+
+# Copy this file to local.properties and generate a release keystore once:
+# keytool -genkeypair -v -keystore app/release.keystore -alias wildcats-lounge \
+#   -keyalg RSA -keysize 2048 -validity 10000 \
+#   -dname "CN=Wildcats Lounge, O=Wildcats Lounge, C=PH"
+#
+# Keep this keystore and these credentials safe. Every release must be signed
+# with the SAME key, otherwise Android will refuse to install the update.
+release.storeFile=app/release.keystore
+release.storePassword=<store-password>
+release.keyAlias=wildcats-lounge
+release.keyPassword=<key-password>

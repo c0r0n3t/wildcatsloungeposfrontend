@@ -1,0 +1,6 @@
+﻿{
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://wildcatsloungepos.onrender.com/downloads/app-release.apk",
+  "releaseNotes": "Version 1.0.9: The in-app update prompt now appears only in the Android app, not in the browser."
+}
