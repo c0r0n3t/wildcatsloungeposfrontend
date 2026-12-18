@@ -75,8 +75,8 @@ function resolveCashierSubTab() {
 
 const STAFF_SESSION_KEY = "pos_staff_session";
 const LOGIN_PATH = "/login";
-const CAFE_OPENING_HOUR = 8;
-const CAFE_CLOSING_HOUR = 19;
+const CAFE_OPENING_HOUR = 0;
+const CAFE_CLOSING_HOUR = 24;
 
 function hasManagerRole(session) {
   return String(session?.role || "")
